@@ -1,34 +1,80 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=28&duration=4000&pause=1000&color=2B5CAE&center=true&vCenter=true&width=500&lines=Hi+👋,+Aku+Vincent!" alt="Typing SVG" />
-</h1>
 
-<p align="center">
-  <img src="https://media1.giphy.com/media/l4Ki01RIvdIQVFhqE/giphy.gif" width="350" alt="Coding GIF"/>
+<div align="center">
+
+# Hi, I'm Vincent.
+
+### Mobile & Full-Stack Developer
+
+Building meaningful digital experiences through modern technology,  
+clean architecture, and continuous learning.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Vincent140206-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vincent140206)
+
+</div>
+
+---
+
+### About Me
+
+I'm a developer passionate about crafting functional, scalable, and user-centered applications.
+
+- Focused on mobile development with Flutter and Kotlin.
+- Building full-stack web applications and RESTful APIs.
+- Exploring local AI, LLMs, and data processing with Python.
+- Interested in software architecture, DevOps, and automation.
+- Always learning, building, and improving.
+
+### Tech Stack
+
+#### Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,kotlin&theme=dark" alt="Mobile Development" />
+</p>
+
+#### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,nodejs,express,laravel&theme=dark" alt="Web Development" />
+</p>
+
+#### Languages & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,supabase&theme=dark" alt="Languages and Databases" />
+</p>
+
+#### Development Tools & Infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,ubuntu,npm,github,postman&theme=dark" alt="Development Tools" />
+</p>
+
+#### AI & Data Exploration
+<p>
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
 </p>
 
 ---
 
-<h3 align="center">I'm Using</h3>
+### GitHub Overview
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,flutter,js,nodejs,mongodb,mysql,postman,github,ts,nextjs" />
-</p>
+<div align="center">
+
+  <img src="https://img.shields.io/github/followers/Vincent140206?style=flat-square&label=Followers&color=2B5CAE" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/Vincent140206?style=flat-square&label=Stars&color=2B5CAE" alt="GitHub Stars" />
+
+  <br/><br/>
+
+  <img src="https://ghstats.dev/api/card?username=Vincent140206&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+  <br/>
+
+  <img src="https://ghstats.dev/api/langs?username=Vincent140206&theme=tokyonight&hide_border=true&layout=compact" alt="Most Used Languages" />
+
+</div>
 
 ---
 
-<h3 align="center">📊 GitHub Stats</h3>
+<div align="center">
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vincent140206&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vincent140206&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+  <sub>Deo vindice.</sub>
 
----
-
-<p align="center">
-  <em>"deo vindice"</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=120&section=footer"/>
-</p>
+</div>
