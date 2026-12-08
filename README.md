@@ -3,10 +3,10 @@
 <td>
 
 <pre>
-============================================================
+------------------------------------------------------------
   Hi, I'm Vincent.
   Mobile &amp; Full-Stack Developer
-============================================================
+------------------------------------------------------------
 
   Building functional, scalable, and meaningful software.
   Interested in architecture, AI, and modern technology.
