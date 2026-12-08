@@ -43,18 +43,6 @@
 
   <img width="99%" src="https://streak-stats.demolab.com?user=Vincent140206&theme=github-dark-blue&hide_border=true&border_radius=0&background=0D1117&ring=8B949E&fire=0D1117&currStreakLabel=C9D1D9&stroke=30363D" />
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://gh-heat.anishroy.com/api/Vincent140206/svg?darkMode=true&transparent=true&colors=161b22,0e4429,006d32,26a641,39d353&radius=2&cellGap=3&borderWidth=0&font=monospace&showLegend=false"
-    />
-    <img
-      width="98%"
-      src="https://gh-heat.anishroy.com/api/Vincent140206/svg?transparent=true&theme=green&radius=2&cellGap=3&borderWidth=0&font=monospace&showLegend=false"
-      alt="Contribution History"
-    />
-  </picture>
-
 </div>
 
 <pre>
