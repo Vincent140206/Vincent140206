@@ -1,80 +1,68 @@
+<table width="100%">
+<tr>
+<td>
+
+<pre>
+============================================================
+  Hi, I'm Vincent.
+  Mobile &amp; Full-Stack Developer
+============================================================
+
+  Building functional, scalable, and meaningful software.
+  Interested in architecture, AI, and modern technology.
+
+------------------------------------------------------------
+  01 / ABOUT
+------------------------------------------------------------
+
+  &gt; Mobile application development
+  &gt; Full-stack development &amp; RESTful APIs
+  &gt; Local AI, LLMs &amp; data exploration
+  &gt; Software architecture &amp; automation
+
+------------------------------------------------------------
+  02 / TECH STACK
+------------------------------------------------------------
+
+  Mobile         : Flutter, Kotlin
+  Frontend       : JavaScript, TypeScript, Next.js
+  Backend        : Node.js, Express, Laravel
+  Database       : PostgreSQL, MySQL, MongoDB, Supabase
+  AI &amp; Data      : Python, Ollama, Jupyter Notebook
+  Infrastructure : Docker, Linux, Git, GitHub
+  Tools          : Postman, npm
+
+</pre>
 
 <div align="center">
 
-# Hi, I'm Vincent.
-
-### Mobile & Full-Stack Developer
-
-Building meaningful digital experiences through modern technology,  
-clean architecture, and continuous learning.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Vincent140206-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vincent140206)
-
-</div>
-
----
-
-### About Me
-
-I'm a developer passionate about crafting functional, scalable, and user-centered applications.
-
-- Focused on mobile development with Flutter and Kotlin.
-- Building full-stack web applications and RESTful APIs.
-- Exploring local AI, LLMs, and data processing with Python.
-- Interested in software architecture, DevOps, and automation.
-- Always learning, building, and improving.
-
-### Tech Stack
-
-#### Mobile Development
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,kotlin&theme=dark" alt="Mobile Development" />
-</p>
-
-#### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,nodejs,express,laravel&theme=dark" alt="Web Development" />
-</p>
-
-#### Languages & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,supabase&theme=dark" alt="Languages and Databases" />
-</p>
-
-#### Development Tools & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,ubuntu,npm,github,postman&theme=dark" alt="Development Tools" />
-</p>
-
-#### AI & Data Exploration
-<p>
-  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-</p>
-
----
-
-### GitHub Overview
-
-<div align="center">
-
-  <img src="https://img.shields.io/github/followers/Vincent140206?style=flat-square&label=Followers&color=2B5CAE" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/Vincent140206?style=flat-square&label=Stars&color=2B5CAE" alt="GitHub Stars" />
-
-  <br/><br/>
-
-  <img src="https://ghstats.dev/api/card?username=Vincent140206&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vincent140206&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vincent140206&theme=github_dark" />
 
   <br/>
 
-  <img src="https://ghstats.dev/api/langs?username=Vincent140206&theme=tokyonight&hide_border=true&layout=compact" alt="Most Used Languages" />
+  <img width="99%" src="https://streak-stats.demolab.com?user=Vincent140206&theme=github-dark-blue&hide_border=true&border_radius=0&background=0D1117&ring=8B949E&fire=0D1117&currStreakLabel=C9D1D9&stroke=30363D" />
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://gh-heat.anishroy.com/api/Vincent140206/svg?darkMode=true&transparent=true&colors=161b22,0e4429,006d32,26a641,39d353&radius=2&cellGap=3&borderWidth=0&font=monospace&showLegend=false"
+    />
+    <img
+      width="98%"
+      src="https://gh-heat.anishroy.com/api/Vincent140206/svg?transparent=true&theme=green&radius=2&cellGap=3&borderWidth=0&font=monospace&showLegend=false"
+      alt="Contribution History"
+    />
+  </picture>
 
 </div>
 
----
+<pre>
 
-<div align="center">
+  Deo vindice.
 
-  <sub>Deo vindice.</sub>
+</pre>
 
-</div>
+</td>
+</tr>
+</table>
